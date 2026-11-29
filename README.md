@@ -1,6 +1,6 @@
 <img src="https://i.ibb.co/JWNqdr4G/image1.jpg" height="350" style="width: 20%; height; auto;" align="left">
-<img src="Suki's Asset/image3.jpeg" height="350" style="width: 20%; height; auto;" align="right">
-<img src="Suki's Asset/image2.jpeg" height="350" style="width: 20%; height; auto;" align="right">
+<img src="https://i.ibb.co/rRmgmfYd/image2.jpg" height="350" style="width: 20%; height; auto;" align="right">
+<img src="https://i.ibb.co/5x226xFj/image3.jpg" height="350" style="width: 20%; height; auto;" align="right">
 
 <div align=center> <img src="https://visitor-badge.laobi.icu/badge?page_id=username.ARG3NTI&left_text=sweethearts&left_color=%2302010&right_color=%233D0b0D" alt="brah"/>
 
