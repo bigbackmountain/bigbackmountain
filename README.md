@@ -1,4 +1,4 @@
-<img src="Suki's Asset/image1.jpeg" height="350" style="width: 20%; height; auto;" align="left">
+<img src="https://i.ibb.co/JWNqdr4G/image1.jpg" height="350" style="width: 20%; height; auto;" align="left">
 <img src="Suki's Asset/image3.jpeg" height="350" style="width: 20%; height; auto;" align="right">
 <img src="Suki's Asset/image2.jpeg" height="350" style="width: 20%; height; auto;" align="right">
 
